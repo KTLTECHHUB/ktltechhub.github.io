@@ -1082,6 +1082,23 @@ main { flex: 1; position: relative; }
 .price-card .amount { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; color: var(--text); margin-top: 0.35rem; }
 .price-card .note { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
 
+/* Christmas + New Year Chess Dude Lifetime offer — remove with #xmas-offer when the offer ends */
+.xmas-offer {
+  margin: -0.35rem 0 1.15rem;
+  padding: 0.95rem 1.15rem;
+  border-radius: var(--radius-card);
+  background: linear-gradient(135deg, #5a1212 0%, #8b1e14 45%, #3d1008 100%);
+  border: 1px solid #d4a017;
+  box-shadow: 0 0 0 1px rgba(212, 160, 23, 0.18), 0 10px 28px rgba(80, 10, 8, 0.35);
+  color: #f8e7b0;
+}
+.xmas-offer p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #f8e7b0;
+}
+
 .contact-layout {
   display: grid; gap: 2rem;
 }
